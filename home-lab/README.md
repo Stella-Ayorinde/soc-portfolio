@@ -71,7 +71,7 @@ Test: ran `whoami /groups` on WS01 and confirmed Event 4688 recorded the process
 ![DC01 ipconfig](03-dc01-ipconfig.png)
 
 **OUs and users in Active Directory**
-![AD OUs and users](04-aduc-ous-users.png)
+![AD OUs, users and Domain Admins](04-ous,-users-and-domain-admins-membership.png)
 
 **Domain user logged on to WS01**
 ![WS01 whoami](06-ws01-whoami.png)
