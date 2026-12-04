@@ -7,7 +7,7 @@ Hands-on blue team work: alert investigations, home lab builds, and detection ru
   - [SOC114 – Malicious Attachment Detected](investigations/SOC114-malicious-attachment.md)
   - [Credential Phishing – Fake Bank Email](investigations/phishing-kaduna-trust-bank.md)
 - Home Lab: [Active Directory Detection Lab](home-lab/README.md)
-- Detections: - Detections: [Detecting Brute Force in Splunk](detections/brute-force-splunk.md)
+- Detections: - [Detecting Brute Force in Splunk](detections/brute-force-splunk.md)
 
 ## Certifications
 CompTIA Security+ · Cisco CCNA · ISC2 CC
