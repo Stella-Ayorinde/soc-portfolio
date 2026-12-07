@@ -10,7 +10,7 @@ Hands-on blue team work: alert investigations, home lab builds, and detection ru
 - Detections: - [Detecting Brute Force in Splunk](detections/brute-force-splunk.md)
 
 ## Certifications
-CompTIA Security+ · Cisco CCNA · ISC2 CC
+Cisco CCNA · ISC2 CC · CompTIA Security+ (exam scheduled Dec 2026)
 
 ## Currently learning
 TryHackMe SOC Level 1 path · Splunk · Phishing analysis · MITRE ATT&CK
