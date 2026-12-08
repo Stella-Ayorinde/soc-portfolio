@@ -10,8 +10,7 @@ Hands-on blue team work: alert investigations, home lab builds, and detection ru
 - Detections:
   - [Detecting Brute Force in Splunk](detections/brute-force-splunk.md)
   - [Detection Validation with Atomic Red Team](detections/atomic-red-team.md)
-- Home Lab: [Active Directory Detection Lab](home-lab/README.md)
-- Detections: - [Detecting Brute Force in Splunk](detections/brute-force-splunk.md)
+
 
 ## Certifications
 Cisco CCNA · ISC2 CC · CompTIA Security+ (exam scheduled Dec 2026)
