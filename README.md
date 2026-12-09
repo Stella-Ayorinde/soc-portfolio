@@ -7,9 +7,11 @@ Hands-on blue team work: alert investigations, home lab builds, and detection ru
   - [SOC114 – Malicious Attachment Detected](investigations/SOC114-malicious-attachment.md)
   - [Credential Phishing – Fake Bank Email](investigations/phishing-kaduna-trust-bank.md)
 - Home Lab: [Active Directory Detection Lab](home-lab/README.md)
+ - [Wazuh SIEM + EDR Deployment](home-lab/wazuh-siem-edr.md)
 - Detections:
   - [Detecting Brute Force in Splunk](detections/brute-force-splunk.md)
   - [Detection Validation with Atomic Red Team](detections/atomic-red-team.md)
+  - [Splunk vs Wazuh Comparison](detections/splunk-vs-wazuh-comparison.md)
 
 
 ## Certifications
