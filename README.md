@@ -3,6 +3,7 @@
 - Investigations:
   - [SOC114 – Malicious Attachment Detected](investigations/SOC114-malicious-attachment.md)
   - [Credential Phishing – Fake Bank Email](investigations/phishing-kaduna-trust-bank.md)
+  - [Tomcat Takeover – CyberDefenders PCAP](investigations/tomcat-takeover-cyberdefenders.md)
 - Home Lab: [Active Directory Detection Lab](home-lab/README.md)
   - [Wazuh SIEM + EDR Deployment](home-lab/wazuh-siem-edr.md)
   - [Splunk vs Wazuh Comparison](home-lab/splunk-vs-wazuh-comparison.md)
